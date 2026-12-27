@@ -1,0 +1,5 @@
+name: "data_broker_deletion"
+title: "Data Broker Deletion"
+description: "Set up and automate data-broker deletion letters with per-broker aliases, reply tagging, and status reports. Use when the user wants brokers to delete their personal data."
+category: "Work and knowledge"
+include_in_prompt: false
